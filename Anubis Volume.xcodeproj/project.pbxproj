@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A5DFCD752F01C86500147E2A /* README.md in Sources */ = {isa = PBXBuildFile; fileRef = A5DFCD742F01C85D00147E2A /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A57EF5612F01874C008D6D14 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		A57EF5532F01874B008D6D14 /* Anubis Volume.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Anubis Volume.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A57EF5602F01874C008D6D14 /* Anubis VolumeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Anubis VolumeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A57EF56A2F01874C008D6D14 /* Anubis VolumeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Anubis VolumeUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5DFCD742F01C85D00147E2A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		A57EF54A2F01874B008D6D14 = {
 			isa = PBXGroup;
 			children = (
+				A5DFCD742F01C85D00147E2A /* README.md */,
 				A57EF5552F01874B008D6D14 /* Anubis Volume */,
 				A57EF5632F01874C008D6D14 /* Anubis VolumeTests */,
 				A57EF56D2F01874C008D6D14 /* Anubis VolumeUITests */,
@@ -236,6 +242,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5DFCD752F01C86500147E2A /* README.md in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
